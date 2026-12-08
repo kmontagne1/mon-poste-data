@@ -6,14 +6,14 @@ Dépôt de validation de mon environnement de travail, réalisé par **Kilian Mo
 
 | Outil | Version | Statut |
 |---|---|---|
-| Git / Git Bash | ... | OK |
-| VS Code | ... | OK |
-| Python | ... | OK |
-| pandas | ... | OK |
-| Notebook (Jupyter VS Code ou Colab) | ... | OK |
-| MySQL Server | ... | OK |
-| MySQL Workbench | ... | OK |
-| Power BI Desktop | ... | OK |
+| Git / Git Bash | git version 2.56.1.windows.2 | OK |
+| VS Code | 1.149.0 | OK |
+| Python | Python 3.14.10 | OK |
+| pandas | 3.1.2 | OK |
+| Notebook (Jupyter VS Code ou Colab) | 7.4.0 | OK |
+| MySQL Server | 8.4.13 | OK |
+| MySQL Workbench | 26.10.0.1 | OK |
+| Power BI Desktop | 2.160.1233.0 64-bit (novembre 2026) | OK |
 
 ## Structure du dépôt
 
@@ -37,8 +37,8 @@ python scripts/ventes.py
 
 | Produit | CA (euros) |
 |---|---|
-| ... | ... |
-| **Total** | **...** |
+| 6 | 849 |
+| **Total** | **849** |
 
 Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power BI.
 
