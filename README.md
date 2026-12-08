@@ -1,6 +1,6 @@
 # Mon poste de Data Analyst
 
-Dépôt de validation de mon environnement de travail, réalisé par **Prénom Nom**.
+Dépôt de validation de mon environnement de travail, réalisé par **Kilian Montagné**.
 
 ## Outils installés
 
