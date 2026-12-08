@@ -51,7 +51,7 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 ![Git Bash](captures/02-gitbash.png)
 
 ### Dépôt GitHub
-![GitHub](captures/03-github.png)
+![GitHub](captures/03-gitbash.png)
 
 ### Python : hello.py
 ![hello.py](captures/04_python_hello.png)
