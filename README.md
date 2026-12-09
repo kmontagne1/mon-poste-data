@@ -37,7 +37,12 @@ python scripts/ventes.py
 
 | Produit | CA (euros) |
 |---|---|
-| 6 | 849 |
+| Latte | 280 |
+| Capuccino | 164 |
+| Espresso | 144 |
+| Cookie | 114 |
+| Chocolat | 87 |
+| Croissant | 64 |
 | **Total** | **849** |
 
 Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power BI.
