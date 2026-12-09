@@ -39,7 +39,7 @@ python scripts/ventes.py
 |---|---|
 | Latte | 280 |
 | Capuccino | 164 |
-| Espresso | 144 |
+| Espresso | 140 |
 | Cookie | 114 |
 | Chocolat | 87 |
 | Croissant | 64 |
